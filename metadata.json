@@ -1,0 +1,6 @@
+{
+  "name": "Numyst AI Carousel Generator",
+  "description": "Premium AI-powered Instagram carousel generator for Numyst perfume campaigns with intelligent bottle analysis and elegant editorial slide designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

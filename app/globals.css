@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Montserrat:wght@100..900&display=swap');
+
+@theme {
+  --font-sans: var(--font-sans), sans-serif;
+  --font-serif: var(--font-serif), serif;
+  --font-mono: var(--font-mono), monospace;
+}
+
+/* Custom Premium Luxury Styles */
+@layer base {
+  body {
+    background-color: #050505;
+    color: #f3f4f6;
+  }
+}
+
+/* Custom scrollbar to keep layout highly elegant */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* Luxury animations */
+@keyframes goldPulse {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.3; }
+}
+
+.gold-glow-bg {
+  position: relative;
+}
+
+.gold-glow-bg::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, rgba(212,175,55,0.3) 0%, rgba(170,124,17,0) 50%, rgba(212,175,55,0.1) 100%);
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+}
